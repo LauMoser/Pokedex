@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('../src/assets/178c2f05237f580268b4081376598084.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+  justify-content: center;
+}
+
+.container {
+  width: 30vw;
+  margin: 50px auto;
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-ver,
+.btn-voltar {
+  margin-top: 20px;
+  width: 100%;
+  background: #2a75bb;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-ver:hover,
+.btn-voltar:hover {
+  background: #014f97;
+}

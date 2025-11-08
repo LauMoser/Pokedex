@@ -1,0 +1,98 @@
+.lista {
+  background: #fafafa;
+  width: 100%;
+  border-radius: 12px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.lista::-webkit-scrollbar {
+  width: 8px;
+}
+
+.lista::-webkit-scrollbar-thumb {
+  background-color: #2a75bb;
+  border-radius: 10px;
+}
+
+.lista ul {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  list-style: none;
+  padding: 0;
+  color: rgb(48, 48, 48);
+}
+
+.lista li {
+  color: rgb(48, 48, 48);
+  background: #fefefe;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  width: 90%;
+  justify-content: space-between;
+}
+
+.lista li span {
+  display: block;
+  margin-top: 5px;
+  color: #555;
+}
+
+.pokemon {
+  align-items: center;
+  display: flex;
+  gap: 30px;
+  width: auto;
+  margin-left: 20px;
+}
+
+.poke-img {
+  width: 70px;
+  height: 70px;
+  image-rendering: pixelated;
+}
+
+.excluir {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+h2 {
+  color: rgb(48, 48, 48);
+  text-align: center;
+}
+
+.excluir {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  color: #e3350d;
+  transition: 0.2s;
+  width: auto;
+}
+
+.excluir:hover {
+  background: none;
+  color: #c22e00;
+}
+ 
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: none;
+}
+
+.status {
+  color: rgb(48, 48, 48);
+  font-weight: 700;
+  text-align: center;
+}

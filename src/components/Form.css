@@ -1,0 +1,86 @@
+.img-logo{
+  width: 20vw;
+  margin-bottom: 20px;
+}
+
+.container-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+label {
+  font-weight: 600;
+  margin-top: 20px;
+  color: #333;
+}
+
+input,
+select,
+textarea {
+  color: #333;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 15px;
+  background-color: #c7c7c73a;
+}
+
+button {
+  background-color: #2a75bb;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  padding: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+button:hover {
+  background: #014f97;
+}
+
+button:focus {
+  outline: none;
+  border-color: none;
+}
+
+.seletor-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.seletor-img > button {
+  width: 40px;
+  background-color: rgb(255, 208, 0);
+}
+
+.seletor-img > button:hover {
+  background-color: rgb(255, 166, 0);
+}
+
+.mensagem {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+.poke-img {
+  width: 100px;
+  height: 100px;
+  image-rendering: pixelated;
+}
